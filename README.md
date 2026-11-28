@@ -112,7 +112,7 @@ Click a section to expand it. Each one has my best work in that language.
 ## 📬 Reach me
 
 - GitHub: [@RatDotRaw](https://github.com/RatDotRaw)
-- Discord: editthislater (yes, that's my handle)
+- Discord: `editthislater` (yes, that's my handle)
 
 <!--
 Here are some ideas to get you started:
